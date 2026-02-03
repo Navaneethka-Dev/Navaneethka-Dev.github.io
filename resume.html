@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resume - Navaneethraj KA | Aspiring Network Engineer">
+    <title>Resume - Navaneethraj KA | Network Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: #fff;
+            color: #000;
+            line-height: 1.15;
+            font-size: 10pt;
+        }
+
+        .print-controls {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 100;
+        }
+
+        .print-btn {
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            border: none;
+            font-size: 12pt;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .resume-container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px 35px;
+        }
+
+        /* Header */
+        .resume-header {
+            text-align: center;
+            border-bottom: 1px solid #000;
+            padding-bottom: 6px;
+            margin-bottom: 8px;
+        }
+
+        .resume-name {
+            font-size: 16pt;
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .resume-title {
+            font-size: 10pt;
+            margin-bottom: 4px;
+        }
+
+        .resume-contact {
+            font-size: 9pt;
+        }
+
+        .resume-contact span {
+            margin: 0 8px;
+        }
+
+        .resume-contact a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        /* Sections */
+        .resume-section {
+            margin-bottom: 6px;
+        }
+
+        .section-title {
+            font-size: 10pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #000;
+            padding-bottom: 2px;
+            margin-bottom: 4px;
+        }
+
+        /* Summary */
+        .summary-text {
+            text-align: justify;
+            font-size: 9pt;
+        }
+
+        /* Education */
+        .education-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 2px;
+        }
+
+        .edu-main {
+            font-size: 9pt;
+        }
+
+        .edu-main strong {
+            font-weight: bold;
+        }
+
+        .edu-details {
+            text-align: right;
+            font-size: 9pt;
+        }
+
+        /* Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3px;
+            font-size: 9pt;
+        }
+
+        .skill-category strong {
+            font-weight: bold;
+        }
+
+        /* Projects */
+        .project-item {
+            margin-bottom: 5px;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1px;
+        }
+
+        .project-title {
+            font-weight: bold;
+            font-size: 9pt;
+        }
+
+        .project-tech {
+            font-size: 8pt;
+            font-style: italic;
+        }
+
+        .project-desc {
+            font-size: 9pt;
+            margin-bottom: 1px;
+        }
+
+        .project-highlights {
+            list-style: disc;
+            margin-left: 15px;
+            font-size: 9pt;
+        }
+
+        .project-highlights li {
+            margin-bottom: 0px;
+        }
+
+        /* Certifications */
+        .cert-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2px;
+            font-size: 9pt;
+        }
+
+        .cert-item {
+            margin-bottom: 1px;
+        }
+
+        /* Achievements */
+        .achievement-list {
+            list-style: disc;
+            margin-left: 15px;
+            font-size: 9pt;
+        }
+
+        .achievement-list li {
+            margin-bottom: 0px;
+        }
+
+        /* Languages & Interests */
+        .info-row {
+            display: flex;
+            gap: 30px;
+            font-size: 9pt;
+        }
+
+        .info-item strong {
+            font-weight: bold;
+        }
+
+        /* Print Styles */
+        @media print {
+            .print-controls {
+                display: none;
+            }
+
+            body {
+                background: white;
+            }
+
+            .resume-container {
+                margin: 0;
+                padding: 20px 30px;
+                max-width: 100%;
+            }
+        }
+
+        @page {
+            margin: 0.5cm;
+            size: A4;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Print Controls -->
+    <div class="print-controls">
+        <a href="index.html" class="print-btn">Back to Portfolio</a>
+        <button class="print-btn" onclick="window.print()">Download PDF</button>
+    </div>
+
+    <!-- Resume Container -->
+    <div class="resume-container">
+        <!-- Header -->
+        <header class="resume-header">
+            <h1 class="resume-name">NAVANEETHRAJ KA</h1>
+            <p class="resume-title">Aspiring Network Engineer | Cloud & Automation Enthusiast</p>
+            <div class="resume-contact">
+                <span><a href="mailto:nvnthrj@gmail.com">nvnthrj@gmail.com</a></span> |
+                <span><a href="tel:+916381206120">+91 6381206120</a></span> |
+                <span>Coimbatore, Tamil Nadu</span> |
+                <span><a href="https://linkedin.com/in/navaneethraj-alagiri"
+                        target="_blank">linkedin.com/in/navaneethraj-alagiri</a></span> |
+                <span><a href="https://github.com/Navaneethka-Dev" target="_blank">github.com/Navaneethka-Dev</a></span>
+            </div>
+        </header>
+
+        <!-- Professional Summary -->
+        <section class="resume-section">
+            <h2 class="section-title">Professional Summary</h2>
+            <p class="summary-text">
+                Motivated and detail-oriented pre-final year B.Tech student specializing in Information Technology
+                with a strong foundation in Network Engineering, Cloud Infrastructure, and Network Automation.
+                Proficient in
+                designing and implementing network solutions using Cisco technologies, Python scripting for automation,
+                and AWS cloud services.
+                Experienced in using tools like Wireshark for traffic analysis and Cisco Packet Tracer for network
+                simulation. Seeking an
+                internship opportunity to apply theoretical knowledge and hands-on project experience to contribute to
+                enterprise network
+                infrastructure while developing professional expertise in a dynamic IT environment.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="resume-section">
+            <h2 class="section-title">Education</h2>
+            <div class="education-item">
+                <div class="edu-main">
+                    <strong>Bachelor of Technology in Information Technology</strong><br>
+                    Sri Krishna College of Technology, Coimbatore
+                </div>
+                <div class="edu-details">
+                    2023 - 2027 (Expected)<br>
+                    <strong>CGPA: 8.08 / 10</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="resume-section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Networking:</strong> TCP/IP, OSI Model, Routing (OSPF, BGP, EIGRP), Switching, VLANs,
+                    Subnetting, Firewall, VPN
+                </div>
+                <div class="skill-category">
+                    <strong>Programming:</strong> Python, Java, C++, Bash Scripting, SQL
+                </div>
+                <div class="skill-category">
+                    <strong>Tools & Technologies:</strong> Cisco Packet Tracer, Wireshark, GNS3, Mininet, Netmiko,
+                    Ansible, Git
+                </div>
+                <div class="skill-category">
+                    <strong>Cloud & DevOps:</strong> AWS (VPC, EC2, S3), Kubernetes, Docker, Terraform, CI/CD
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="resume-section">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">NetAutomate Pro - Network Automation Tool</span>
+                    <span class="project-tech">Python | Netmiko | Jinja2 | YAML</span>
+                </div>
+                <p class="project-desc">Developed a comprehensive Python-based network automation solution for
+                    multi-vendor environments.</p>
+                <ul class="project-highlights">
+                    <li>Automated configuration deployment for 50+ Cisco and Juniper devices, reducing manual effort by
+                        70%</li>
+                    <li>Implemented Jinja2 templates for dynamic configuration generation with YAML-based device
+                        inventory</li>
+                    <li>Built automated backup system with version control integration for network configuration
+                        management</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">AWS Cloud Network Infrastructure</span>
+                    <span class="project-tech">AWS | Terraform | VPC | ALB</span>
+                </div>
+                <p class="project-desc">Designed and deployed production-grade multi-tier network architecture on AWS
+                    using Infrastructure as Code.</p>
+                <ul class="project-highlights">
+                    <li>Created VPC with public/private subnets across multiple Availability Zones for high availability
+                    </li>
+                    <li>Configured NAT Gateway, Application Load Balancer, and security groups for secure traffic flow
+                    </li>
+                    <li>Achieved 99.9% uptime with automated infrastructure provisioning using Terraform</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">SDN Traffic Controller</span>
+                    <span class="project-tech">Python | Ryu | Mininet | OpenFlow</span>
+                </div>
+                <p class="project-desc">Built a Software-Defined Networking controller application for custom traffic
+                    management.</p>
+                <ul class="project-highlights">
+                    <li>Implemented QoS enforcement and load balancing algorithms using Ryu SDN framework</li>
+                    <li>Developed REST API for real-time traffic visualization and policy management</li>
+                    <li>Improved network QoS by 40% through intelligent traffic routing in Mininet emulation</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <span class="project-title">Network Security Scanner</span>
+                    <span class="project-tech">Python | Scapy | Nmap | Threading</span>
+                </div>
+                <p class="project-desc">Created a network security assessment tool for vulnerability detection and
+                    security auditing.</p>
+                <ul class="project-highlights">
+                    <li>Built port scanning and service detection modules with multi-threading for faster execution</li>
+                    <li>Implemented ARP spoofing detection and CVE vulnerability identification features</li>
+                    <li>Generated comprehensive PDF security reports with remediation recommendations</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section class="resume-section">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-list">
+                <div class="cert-item">Introduction to Networks - Cisco Networking Academy</div>
+                <div class="cert-item">Switching, Routing & Wireless Essentials - Cisco</div>
+                <div class="cert-item">Introduction to Cybersecurity - Cisco</div>
+                <div class="cert-item">Python Essentials - Cisco Networking Academy</div>
+                <div class="cert-item">AWS Cloud Foundations - Amazon Web Services</div>
+                <div class="cert-item">CCNA (200-301) - Pursuing</div>
+            </div>
+        </section>
+
+        <!-- Achievements & Activities -->
+        <section class="resume-section">
+            <h2 class="section-title">Achievements & Activities</h2>
+            <ul class="achievement-list">
+                <li>Active member of the College Technical Club - Network & Cloud Computing Division</li>
+                <li>Participated in National Level Hackathon on Network Automation and scored among Top 50 teams</li>
+                <li>Conducted workshop on "Introduction to Network Automation with Python" for juniors</li>
+                <li>Contributed to open-source network automation projects on GitHub</li>
+                <li>Consistent academic performer with CGPA above 8.0 throughout the course</li>
+            </ul>
+        </section>
+
+        <!-- Languages & Interests -->
+        <section class="resume-section">
+            <div class="info-row">
+                <div class="info-item">
+                    <strong>Languages:</strong> English (Fluent), Tamil (Native), Hindi (Basic)
+                </div>
+                <div class="info-item">
+                    <strong>Interests:</strong> Network Security, Cloud Infrastructure, SDN Technologies, Home Lab
+                    Projects, Tech Blogging
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
